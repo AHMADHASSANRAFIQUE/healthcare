@@ -1,0 +1,154 @@
+.doctor-detail-container {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.doctor-profile-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease;
+}
+
+.doctor-header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid #edf2f7;
+    padding-bottom: 2rem;
+}
+
+.profile-photo-placeholder {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #3182ce, #2c5282);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    box-shadow: 0 4px 10px rgba(49, 130, 206, 0.3);
+}
+
+.profile-photo-placeholder img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.doctor-name-large {
+    font-size: 2.5rem;
+    color: #0f172a;
+    margin: 0 0 0.5rem 0;
+    font-weight: 800;
+}
+
+.doctor-spec-large {
+    font-size: 1.25rem;
+    color: #2b6cb0;
+    font-weight: 700;
+    margin: 0 0 1rem 0;
+}
+
+.rating-badge {
+    display: inline-block;
+    background: #fff3cd;
+    color: #d69e2e;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.doctor-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+    background: #f7fafc;
+    padding: 1.5rem;
+    border-radius: 12px;
+}
+
+.info-item label {
+    display: block;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #4a5568;
+    margin-bottom: 0.25rem;
+    font-weight: 700;
+}
+
+.info-item p {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.doctor-bio-section h3,
+.doctor-qualifications h3 {
+    font-size: 1.5rem;
+    color: #0f172a;
+    margin-bottom: 1rem;
+    font-weight: 800;
+}
+
+.doctor-bio-section p {
+    color: #1e293b;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    font-weight: 500;
+}
+
+.book-appointment-btn {
+    width: 100%;
+    padding: 1.25rem;
+    background: linear-gradient(135deg, #0e3c5d 0%, #2a9d8f 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(14, 60, 93, 0.2);
+}
+
+.book-appointment-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(14, 60, 93, 0.3);
+}
+
+.success-toast {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    background: #48bb78;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    animation: slideInRight 0.3s ease;
+    z-index: 2000;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

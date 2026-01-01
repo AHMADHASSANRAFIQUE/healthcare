@@ -1,0 +1,104 @@
+.medical-records-container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.add-btn {
+    background: #2ecc71;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.add-btn:hover {
+    transform: translateY(-2px);
+    background: #27ae60;
+}
+
+.records-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 1.5rem;
+}
+
+.record-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid #3498db;
+    transition: transform 0.2s;
+}
+
+.record-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.record-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+
+.record-date {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.record-diagnosis {
+    color: #2c3e50;
+    margin: 0.5rem 0;
+    font-size: 1.25rem;
+}
+
+.record-symptoms {
+    color: #e74c3c;
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+.record-details {
+    color: #34495e;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+}
+
+.record-notes {
+    background: #fff3cd;
+    padding: 0.5rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: #856404;
+}
+
+.record-patient {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.no-data {
+    color: white;
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 2rem;
+}
+
+.mt-4 {
+    margin-top: 1rem;
+}

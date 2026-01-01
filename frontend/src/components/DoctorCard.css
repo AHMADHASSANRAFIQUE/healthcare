@@ -1,0 +1,40 @@
+.doctor-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-name {
+    color: #0f172a;
+    font-size: 1.35rem;
+    font-weight: 800;
+    margin: 0;
+    letter-spacing: -0.01em;
+}
+
+.doctor-specialization {
+    color: #2b6cb0;
+    font-weight: 700;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.doctor-fees,
+.doctor-rating,
+.doctor-availability {
+    color: #334155;
+    font-size: 0.9rem;
+    margin: 0;
+    font-weight: 500;
+}
